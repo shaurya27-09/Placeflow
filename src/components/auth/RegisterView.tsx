@@ -616,12 +616,12 @@ export const RegisterView: React.FC<RegisterViewProps> = ({ onBackToLogin }) => 
             </p>
           </div>
 
-          {/* Quick Demo Access for Hackathon Testing */}
+          {/* Quick Demo Access for Evaluation Testing */}
           <div className="pt-3 border-t border-slate-200 dark:border-slate-800">
             <div className="flex items-center gap-1.5 mb-2 text-slate-500 dark:text-slate-400">
               <Sparkles className="w-3.5 h-3.5 text-amber-500" />
               <span className="text-[11px] font-bold uppercase tracking-wider">
-                Hackathon Demo Testing (1-Click Access)
+                Quick Demo Access (1-Click Evaluation)
               </span>
             </div>
             <div className="grid grid-cols-3 gap-2">
@@ -837,12 +837,12 @@ export const RegisterView: React.FC<RegisterViewProps> = ({ onBackToLogin }) => 
             </p>
           </div>
 
-          {/* Quick Demo Access for Hackathon Testing */}
+          {/* Quick Demo Access for Evaluation Testing */}
           <div className="pt-3 border-t border-slate-200 dark:border-slate-800">
             <div className="flex items-center gap-1.5 mb-2 text-slate-500 dark:text-slate-400">
               <Sparkles className="w-3.5 h-3.5 text-amber-500" />
               <span className="text-[11px] font-bold uppercase tracking-wider">
-                Hackathon Demo Testing (1-Click Access)
+                Quick Demo Access (1-Click Evaluation)
               </span>
             </div>
             <div className="grid grid-cols-3 gap-2">

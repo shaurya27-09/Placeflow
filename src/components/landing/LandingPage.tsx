@@ -105,7 +105,7 @@ export const LandingPage: React.FC = () => {
                   PlaceFlow
                 </span>
                 <span className="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-blue-100 dark:bg-blue-900/60 text-blue-700 dark:text-blue-300">
-                  SIH USICT012
+                  Campus TPC Portal
                 </span>
               </div>
             </div>
@@ -151,7 +151,7 @@ export const LandingPage: React.FC = () => {
             className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-800 text-blue-700 dark:text-blue-300 text-xs font-semibold mb-6 shadow-2xs"
           >
             <Sparkles className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-            <span>Smart India Hackathon 2026 Problem Statement USICT012</span>
+            <span>AI-Powered Placement Management System</span>
           </motion.div>
 
           {/* Main Title */}
@@ -238,7 +238,7 @@ export const LandingPage: React.FC = () => {
               Engineered for the Modern Placement Office
             </h2>
             <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base mt-3">
-              Addressing every core requirement of the USICT012 problem statement with high-precision automation.
+              Addressing every core requirement of university campus recruitment with high-precision automation.
             </p>
           </div>
 
@@ -285,7 +285,7 @@ export const LandingPage: React.FC = () => {
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
                 <span className="px-3 py-1 rounded-full bg-blue-500/20 text-blue-300 text-xs font-bold border border-blue-400/30">
-                  SIH 2026 Special Solution
+                  Campus Placement Management Platform
                 </span>
                 <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
                   Solving the 4 Critical Pillars of College Placements
@@ -341,10 +341,10 @@ export const LandingPage: React.FC = () => {
           <div className="flex items-center gap-2">
             <span className="font-bold text-slate-800 dark:text-slate-200">PlaceFlow</span>
             <span>—</span>
-            <span>Developed for Smart India Hackathon 2026 (Problem Statement USICT012)</span>
+            <span>University Placement Portal</span>
           </div>
           <div>
-            <span>Frontend Hackathon MVP • Modular & Firebase Ready</span>
+            <span>Digital TPC Workflow Platform • Modular & Production Ready</span>
           </div>
         </div>
       </footer>

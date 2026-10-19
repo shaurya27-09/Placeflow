@@ -421,7 +421,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCreateDrive, onOpenMobileD
         </div>
       </div>
 
-      {/* Profile / Problem Statement (USICT012) Metadata Modal */}
+      {/* Profile / System Specifications Metadata Modal */}
       {showProfileModal && (
         <div className="fixed inset-0 z-[9999] bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
           <div className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-2xl max-w-lg w-full flex flex-col max-h-[85vh] my-auto animate-in zoom-in-95 overflow-hidden">
@@ -461,10 +461,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCreateDrive, onOpenMobileD
                 <div className="flex items-center justify-between">
                   <span className="font-bold text-blue-900 dark:text-blue-300 flex items-center gap-1.5">
                     <ShieldCheck className="w-4 h-4 text-blue-600 dark:text-blue-400" />
-                    Problem Statement Info
+                    Platform Specifications
                   </span>
                   <span className="px-2 py-0.5 rounded-md bg-blue-600 text-white font-mono font-bold text-[10px]">
-                    SIH 2026: USICT012
+                    PlaceFlow v1.0
                   </span>
                 </div>
                 <p className="text-slate-600 dark:text-slate-300 text-[11px] leading-relaxed">
